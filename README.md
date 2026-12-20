@@ -1,21 +1,27 @@
-# AquaRakshak
-Vanilla HTML/CSS/JS + Chart.js frontend, Node/Express backend, Supabase PostgreSQL.
+ ##AQUARAKSHAK
 
-## Connect Supabase (about 2 minutes)
-1. Create a project at supabase.com.
-2. SQL Editor: run `database/schema.sql`, then `database/seed.sql` (it prints the meter id).
-3. Project Settings > API: copy the Project URL and the **service_role** key.
-4. `cd backend && cp .env.example .env`, then set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in `backend/.env`. The Node backend loads these values with `dotenv`; `main.py` only starts that backend. Never put the service-role key in frontend code or commit any `.env` file.
-5. `npm install && npm run check-db` (all four tables should say ok), then `npm start` and open http://localhost:3000
+**AquaRakshak – Every Drop Counts!**
 
-The root `.gitignore` excludes `.env` files, Python virtual environments, and Node dependencies. If a Supabase secret was already pushed to GitHub, rotate it in Supabase; ignoring the file does not remove credentials from earlier commits.
+# Overview
+AquaRakshak is a web-based water monitoring and conservation platform that helps users track their water consumption and identify excessive usage. It provides a simple dashboard with visual insights and alerts whenever water usage exceeds 125% of the normal baseline. The main goal is to encourage responsible water consumption and reduce water wastage through technology.
 
-Save a reading (replace METER_ID):
-`curl -X POST localhost:3000/api/readings -H "content-type: application/json" -d '{"meter_id":"METER_ID","previous_reading":100,"current_reading":260,"days":10}'`
-Then press "Load saved data" on the dashboard.
+##  Features
+- Monitor water consumption.
+- Visualize usage through interactive charts.
+- Get alerts for excessive water usage.
+- Compare current usage with normal consumption.
+- Promote responsible water management.
 
-## Alert rule
-Alert when average daily usage > 125% of the meter's `expected_daily_usage`. Rule-based, not AI.
+##  Tech Stack
+- HTML, CSS, JavaScript
+- Node.js & Express.js
+- Supabase & PostgreSQL
+- Chart.js
 
-## Before deploying
-Replace `https://example.com` in `index.html`, `robots.txt`, `sitemap.xml`.
+##  Future Scope
+- Real-time monitoring using IoT sensors.
+- Water leakage detection.
+- AI-based water consumption prediction.
+- Smart notifications and recommendations.
+
+**Our Goal:** To make water conservation easier through technology because every drop counts! 
